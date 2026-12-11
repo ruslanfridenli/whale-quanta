@@ -24,3 +24,4 @@
 - patch 23 — whale quanta — pixel forge
 - patch 24 — whale quanta — pixel forge
 - patch 25 — whale quanta — pixel forge
+- patch 26 — whale quanta — pixel forge
