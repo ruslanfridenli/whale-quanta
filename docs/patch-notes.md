@@ -48,3 +48,4 @@
 - patch 47 — whale quanta — pixel forge
 - patch 48 — whale quanta — pixel forge
 - patch 49 — whale quanta — pixel forge
+- patch 54 — whale quanta — pixel forge
